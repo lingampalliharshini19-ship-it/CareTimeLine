@@ -23,9 +23,8 @@ def get_db():
     conn.row_factory = sqlite3.Row
     return conn
 
-
 def init_db():
-    conn = get_db()
+ conn = get_db()
 
     conn.execute("""
         CREATE TABLE IF NOT EXISTS reports (
@@ -1543,11 +1542,11 @@ def doctor_report():
 # START APPLICATION
 # --------------------------------------------------
 
+init_db()
+
 if __name__ == "__main__":
 
-    init_db()
-
-    print("CareTimeline is starting...")
+    print("CareTimeLine is starting...")
     print("Open your browser at http://127.0.0.1:5000")
 
     app.run(
