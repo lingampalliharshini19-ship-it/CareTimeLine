@@ -24,7 +24,7 @@ def get_db():
     return conn
 
 def init_db():
- conn = get_db()
+    conn = get_db()
 
     conn.execute("""
         CREATE TABLE IF NOT EXISTS reports (
@@ -38,7 +38,6 @@ def init_db():
         )
     """)
 
-    # Add notes column to older database if missing.
     columns = [
         row["name"]
         for row in conn.execute("PRAGMA table_info(reports)").fetchall()
@@ -49,7 +48,6 @@ def init_db():
 
     conn.commit()
     conn.close()
-
 
 # --------------------------------------------------
 # TRANSLATIONS
