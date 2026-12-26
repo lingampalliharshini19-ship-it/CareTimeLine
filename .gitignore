@@ -1,0 +1,8 @@
+caretimeline.db
+*.db
+__pycache__/
+*.pyc
+app_backup.py
+.env
+venv/
+.venv/
