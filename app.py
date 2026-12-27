@@ -882,6 +882,29 @@ HTML = """
         @media (max-width: 620px) {
             .app-shell {
                 display: block;
+                .stats {
+    grid-template-columns: 1fr;
+    gap: 12px;
+}
+
+.stat {
+    padding: 18px;
+}
+
+.topbar {
+    align-items: flex-start;
+}
+
+.language-box {
+    width: 100%;
+}
+
+input,
+select,
+textarea,
+button {
+    max-width: 100%;
+}
             }
 
             .sidebar {
